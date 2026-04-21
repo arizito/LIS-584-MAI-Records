@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ns:ead xmlns:ns="http://ead3.archivists.org/schema/undeprecated/">
+	<control>
+		<recordid>MS085</recordid>
+		
+		<filedesc>
+			<titlestmt>
+				<titleproper>Muslim Alliance of Indiana Records</titleproper>
+				<author>Finding aid prepared by Ariana Zito</author>
+				<publicationstmt>
+					<publisher>Indiana University Indianapolis General Collections</publisher>
+					<address>
+						<addressline>University Libary</addressline>
+						<addressline>755 W. Michigan St.</addressline>
+						<addressline>Room 0133</addressline>
+						<addressline>Indianapolis, IN 46202</addressline>
+					</address>
+					<date>April, 2026</date>
+				</publicationstmt>
+			</titlestmt>
+		</filedesc>
+
+		<maintenancestatus value="new"></maintenancestatus>
+		<maintenanceagency>
+			<agencyname>Indiana University Indianapolis General Collections</agencyname>
+		</maintenanceagency>
+		<languagedeclaration>
+			<language langcode="eng">English</language>
+			<script scriptcode="Latn">Latin</script>
+		</languagedeclaration>
+		<conventiondeclaration>
+			<abbr>DACS</abbr>
+			<citation>Describing Archives: a Content Standard</citation>
+		</conventiondeclaration>
+		<rightsdeclaration>
+			<abbr>CC0</abbr>
+			<citation href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0
+				Universal (CC0 1.0)</citation>
+			<descriptivenote>This work has been dedicated to the public domain, meaning that
+				you can copy, modify, distribute and perform the work, even for commercial
+				purposes, without asking permission.</descriptivenote>
+		</rightsdeclaration>
+		
+		<maintenancehistory>
+			<maintenanceevent>
+				<eventtype value="created"></eventtype>
+				<eventdatetime standarddatetime="2026-04">April 2026></eventdatetime>
+				<agenttype value="human"></agenttype>
+				<agent>Ariana Zito</agent>
+				<eventdescription>Finding aid created.</eventdescription>
+			</maintenanceevent>
+		</maintenancehistory>
+	</control>  
+	
+	<archdesc level="collection"> 
+		<did>
+			<unittitle>Muslim Alliance of Indiana Records</unittitle>
+			<unitid>MS084</unitid>
+			<repository>
+				<corpname source="NAF" identifier="">
+					<part>Indiana University Indianapolis </part>
+					<part>General Collections</part>
+				</corpname>
+				<address>
+					<addressline>University Library</addressline>
+					<addressline>755 W. Michigan St.</addressline>
+					<addressline>Room 0133</addressline>
+					<addressline>Indianapolis, IN 46202</addressline>
+				</address>
+			</repository>
+			<langmaterial>
+				<language langcode="eng">English</language>
+				<language langcode="ara">Arabic</language>
+					<script scriptcode="Latn">Latin</script>
+				<descriptivenote>
+					<p>Collection is predominately in English, with brief portions in Arabic.</p>
+				</descriptivenote>
+			</langmaterial>
+			<physdescset parallel="true" coverage="part">
+				<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+					<quantity>132</quantity>
+					<unittype>digital files</unittype>
+				</physdescstructured>
+				<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+					<quantity>63.6</quantity>
+					<unittype>megabytes</unittype>
+				</physdescstructured>
+			</physdescset>
+			<unitdatestructured unitdatetype="inclusive">
+				<daterange>
+					<fromdate>2005</fromdate>
+					<todate>2011</todate>
+				</daterange>
+			</unitdatestructured>
+			<unitdatestructured unitdatetype="bulk">
+				<daterange>
+					<fromdate>2009</fromdate>
+					<todate>2011</todate>
+				</daterange>
+			</unitdatestructured>
+			<origination label="Creator">
+				<corpname encodinganalog="110" source="local">
+					<part>Muslim Alliance of Indiana</part>
+				</corpname>
+			</origination>
+		</did>
+		<accessrestrict>
+			<p>These records contain sensitive information about MAI and members of the group. Restrictions, where applicable, are indicated at the series level.</p>
+		</accessrestrict>
+		<userestrict>
+			<p>Copyright was transferred to Indiana University Indianapolis General Collections at time of accquisition. Please contact repository for further information.</p> 
+		</userestrict>
+		<acqinfo>
+			<chronlist>
+				<chronitem>
+					<datesingle>2018-04</datesingle>
+					<event>Transfer from
+						<persname>Shariq Siddiqui</persname>
+					</event>
+				</chronitem>
+			</chronlist>
+		</acqinfo>
+		<bioghist>
+			<head>Administrative History</head>
+			
+			<p>MAI (Muslim Alliance of Indiana) is a non-profit organization based in Indiana dedicated to encouraging civic engagement among Indiana Muslims. MAI focuses on bringing together Muslims communities, political outreach, and engaging with Muslim women and youth.</p>
+			<p>The group formed after the September 11, 2001 terrorist attacks, which spurred a wave of Islamophobia across the United States, including hate crimes, racial profiling, and disconnection among Muslim communities. In response to the sudden rise in hatred against Muslims, a group of Muslim community leaders MAI formed in October of 2001. They began with the goals of changing the negative perceptions of Muslims, educating government and interfaith leaders on Muslim people and issues, and to provide legal help and outreach to victims of hate crimes and legal injustices.</p>
+			<p>The group ran on a volunteer-basis as an unincorporated institution and struggled to find its footing until 2004, when the group began to reach out to public leaders and elected officials. In 2004, MAI reached out to Governor Mitch Daniels, beginning their annual Governor’s Iftar. These events brought together Indiana Muslims with their government to celebrate the breaking of the daily fast during Ramadan. By 2005, with support from local government leaders, MAI incorporated and became a 501(c)(3).</p>
+			<p>In addition to events, MAI furthered its message with <emph render="italic">The Muslim Hoosier</emph>, a quarterly publication with coverage relating to MAI and documenting topics of importance to Indiana Muslims. The first issue was published in 2007 and would go on to send issues to over 10,000 Indiana residents. </p>
+		</bioghist>
+		<scopecontent>
+			<head>Scope and Content</head>
+			<p>These records contain documents, photographs, and correspondence relating to MAI and its functions. These materials were created during the process of MAI daily operations.</p>
+			<p>This collection is organized into 6 series: Administrative files, Correspondence, Events, Financial records, Photographs, and Publications. Series I: Administrative files is further organized into Sub-series 1: Board of Directors.</p>
+		</scopecontent>
+		<controlaccess>
+			<corpname relator="creator" source="local">
+				Muslim Alliance of Indiana
+			</corpname>
+			<subject source="lcsh" identifier="http://id.loc.gov/authorities/subjects/sh85029254">
+				<part>Community organization</part>
+			</subject>
+			<subject source="lcsh" identifier="http://id.loc.gov/authorities/subjects/sh2005004457">
+				<part>Islamophobia</part>
+				<part>United States</part>
+				<part>21st century</part>
+			</subject>
+			<subject source="local">
+				<part>Muslim Americans</part>
+			</subject>
+			<subject source="lcsh" identifier="http://id.loc.gov/authorities/subjects/sh85089077">
+				<part>Muslims</part>
+				<part>United States</part>
+				<part>Societies, etc.</part>
+			</subject>
+			<subject source="lcsh" identifier="http://id.loc.gov/authorities/subjects/sh85032985">
+				<part>Nonprofit organizations</part>
+			</subject>
+			<persname source="lcnaf" identifier="https://lccn.loc.gov/no2018030619">
+				<part localtype="surname">Siddiqui</part>
+				<part localtype="givenname">Shariq</part>
+				<part localtype="dates">1971-</part>
+		</persname>
+		</controlaccess>
+		<dsc>
+			<c01 level="series">
+				<did>
+					<unittitle>Series I - Administrative records</unittitle>
+					<unitid>MS084-1</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2007">2007</fromdate>
+							<todate standarddate="2012">2012</todate>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>27</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>4.5</quantity>
+							<unittype>megabytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This series contains annual reports, meeting minutes, member and committee lists, bylaws, grant proposals, and organizational structure documents pertaining to the administrative functions of MAI.</p>
+					<p>Series contains a sub-series, Board of Directors, which covers documents pertaining to the MAI Board of Directors.</p>
+				</scopecontent>
+			</c01>
+			<c03 level="file">
+				<unittitle>Annual reports</unittitle>
+				<unitid>MS084-1-1.1</unitid>
+				<unitdatestructured unitdatetype="inclusive">
+					<datesingle standarddate="2010">2010</datesingle>
+				</unitdatestructured>
+			</c03>
+			<c02 level="sub-series">
+				<unittitle>Board of Directors</unittitle>
+				<unitid>MS084-1-1.2</unitid>
+				<unitdatestructured unitdatetype="inclusive">
+					<fromdate standarddate="2007">2007</fromdate>
+					<todate standarddate="2012">2012</todate>
+				</unitdatestructured>
+			</c02>
+			<c03 level="file">
+				<unittitle>Committees</unittitle>
+				<unitid>MS084-1-1.2-1.2.1</unitid>
+			</c03>
+			<c03 level="file">
+				<unittitle>Meeting minutes and notes</unittitle>
+				<unitid>MS084-1-1.2-1.2.2</unitid>
+				<unitdatestructured unitdatetype="inclusive">
+					<fromdate standarddate="2008">2008</fromdate>
+					<todate standarddate="2012">2012</todate>
+				</unitdatestructured>
+			</c03>
+			<c03 level="file">
+				<unittitle>Member lists</unittitle>
+				<unitid>MS084-1-1.2-1.2.3</unitid>
+				<unitdatestructured unitdatetype="inclusive">
+					<fromdate standarddate="2007">2007</fromdate>
+					<todate standarddate="2010">2010</todate>
+				</unitdatestructured>
+			</c03>
+			<c03 level="file">
+				<unittitle>Bylaws</unittitle>
+				<unitid>MS084-1-1.3</unitid>
+				<unitdatestructured unitdatetype="inclusive">
+					<datesingle standarddate="2009">2009</datesingle>
+				</unitdatestructured>
+			</c03>
+			<c03 level="file">
+				<unittitle>Grants</unittitle>
+				<unitid>MS084-1-1.4</unitid>
+				<unitdatestructured unitdatetype="inclusive">
+					<datesingle standarddate="2011">2011</datesingle>
+				</unitdatestructured>
+			</c03>
+			<c03 level="file">
+				<unittitle>Organization structure</unittitle>
+				<unitid>MS084-1-1.5</unitid>
+				<unitdatestructured unitdatetype="inclusive">
+					<datesingle standarddate="2010">2010</datesingle>
+				</unitdatestructured>
+			</c03>
+			<c01 level="series">
+				<did>
+					<unittitle>Series II - Correspondence</unittitle>
+					<unitid>MS084-2</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2006">2006</fromdate>
+							<todate standarddate="2012">2012</todate>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>16</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>6.6</quantity>
+							<unittype>megabytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>Correspondence primarily consists of emails from various sources to and from Shariq Siddiqui. Also contains correspondence between Tarek Zaher and MAI discussing Zaher’s concerns with MAI members.</p>
+					<p>Arranged in alphabetical order by recipient.</p>
+				</scopecontent>
+			</c01>
+			<c01 level="series">
+				<did>
+					<unittitle>Series III - Events</unittitle>
+					<unitid>MS084-3</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2006">2006</fromdate>
+							<todate standarddate="2012">2012</todate>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>46</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>21.5</quantity>
+							<unittype>megabytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This series contains documents, flyers, scripts, meeting notes, forms, and photographs relating to the various events put on by MAI.</p>
+					<p>Arranged in alphabetical order by folder title.</p>
+				</scopecontent>
+			</c01>
+			<c03 level="file">
+				<did>
+					<unittitle>Annual conventions</unittitle>
+					<unitid>MS084-3-3.1</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2006">2006</fromdate>
+							<todate standarddate="2010">2010</todate>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>14</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>5.2</quantity>
+							<unittype>megabytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This folder contains programs, flyers, scripts, meeting notes, and forms pertaining to the annual conventions put on by MAI. Most of the materials pertain to the third annual convention in 2010. Prior to its naming as the annual convention, MAI referred to this event as the “Muslim Alliance of Indiana Retreat.” All events held sessions pertaining to Muslim issues and MAI related discussions, as well as breaks for prayer.</p>
+					<p>Arranged in alphabetical order by file title.</p>
+				</scopecontent>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Domestic violence conference</unittitle>
+					<unitid>MS084-3-3.2</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<datesingle standarddate="2011">2011</datesingle>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>3</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>131</quantity>
+							<unittype>kilobytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This folder contains a program, grant proposal, and program narrative related to a domestic violence conference hosted by MAI in 2011. Sessions included in program were: Faith as a resource against Domestic Violence, Faith, Culture and Domestic Violence, Using the law to empower immigrant victims, Public Benefits and Issues of Language Access, From Crisis to Collaboration, and Stories of Compassion. Proposed keynote speakers for the event were Mufti of Rwanda and Ann Delany.</p>
+					<p>Arranged in alphabetical order by file title.</p>
+				</scopecontent>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Event photographs</unittitle>
+					<unitid>MS084-3-3.3</unitid>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>7</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>3.5</quantity>
+							<unittype>megabytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This folder contains photographs from MAI events that are related to unspecified MAI events. Photographs are not labeled by date or event.</p>
+					<p>Arranged in alphabetical order by file title.</p>
+				</scopecontent>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Iftar</unittitle>
+					<unitid>MS084-3-3.4</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2009">2009</fromdate>
+							<todate standarddate="2012">2012</todate>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>12</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>9.0</quantity>
+							<unittype>megabytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This folder contains forms, tickets, attendee preregistration lists, photographs, and final remarks from MAI’s Iftar events. Most documents pertain to the 2009 Iftar event.</p>
+					<p>In cooperation with the Governor of Indiana, MAI hosted an annual Iftar at the statehouse, which connected local government with their constituents. The first Iftar was held in 2004.</p>
+					<p>Arranged in alphabetical order by file title.</p>
+				</scopecontent>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Interfaith luncheon</unittitle>
+					<unitid>MS084-3-3.5</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<datesingle standarddate="2009">2009</datesingle>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>3</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>3.0</quantity>
+							<unittype>megabytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This folder contains programs and tickets from the MAI interfaith luncheon event held on October 23, 2009. This event was an interfaith dialogue between Kadi of Jerusalem and Rabbi Kronish, which took place at IUPUI Campus Center.</p>
+					<p>Arranged in alphabetical order by file title.</p>
+				</scopecontent>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Miscellaneous programs</unittitle>
+					<unitid>MS084-3-3.6</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2010">2010</fromdate>
+							<todate standarddate="2011">2011</todate>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>7</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>659</quantity>
+							<unittype>kilobytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This folder contains scripts, notes, programs, and press releases from various MAI programs held from 2010 to 2011. These programs include: McMiracle on 38th Street, 2011 fundraiser, Access to Justice luncheon, MAI tickets to Indianapolis Indians v Louisville Bats baseball game, and the 2010 program list.</p>
+					<p>Arranged in alphabetical order by file title.</p>
+				</scopecontent>
+			</c03>
+			<c01 level="series">
+				<did>
+					<unittitle>Series IV - Financial records</unittitle>
+					<unitid>MS084-4</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2009">2009</fromdate>
+							<todate standarddate="2012">2012</todate>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>9</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>616</quantity>
+							<unittype>kilobytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This series contains balance sheets, bank statements, budget spreadsheets, profit and loss comparisons, and tax forms from MAI. Series is not comprehensive.</p>
+					<p>Arranged in alphabetical order by folder title.</p>
+				</scopecontent>
+			</c01>
+			<c03 level="file">
+				<did>
+					<unittitle>Balance sheets</unittitle>
+					<unitid>MS084-4-4.1</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+							<datesingle standarddate="2010">2010</datesingle>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Bank statements</unittitle>
+					<unitid>MS084-4-4.2</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2010">2010</fromdate>
+							<todate standarddate="2012">2012</todate>
+						</daterange>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Budgets</unittitle>
+					<unitid>MS084-4-4.3</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+							<datesingle standarddate="2010">2010</datesingle>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Profit and loss documents</unittitle>
+					<unitid>MS084-4-4.4</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2009">2009</fromdate>
+							<todate standarddate="2010">2010</todate>
+						</daterange>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Tax documents</unittitle>
+					<unitid>MS084-4-4.5</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+							<datesingle standarddate="2009">2009</datesingle>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c01 level="series">
+				<did>
+					<unittitle>Series V - Publications</unittitle>
+					<unitid>MS084-5</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2005">2005</fromdate>
+							<todate standarddate="2011">2011</todate>
+						</daterange>
+					</unitdatestructured>
+					<physdescset parallel="true" coverage="part">
+						<physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+							<quantity>22</quantity>
+							<unittype>digital files</unittype>
+						</physdescstructured>
+						<physdescstructured coverage="part" physdescstructuredtype="materialtype">
+							<quantity>22.9</quantity>
+							<unittype>megabytes</unittype>
+						</physdescstructured>
+					</physdescset>
+				</did>
+				<scopecontent>
+					<head>Scope and Content</head>
+					<p>This series contains brochures, magazines, news briefings, PowerPoint presentations, addresses, and website creation documents from the MAI organization throughout its operations.</p>
+					<p>Arranged in alphabetical order by folder title.</p>
+				</scopecontent>
+			</c01>
+			<c03 level="file">
+				<did>
+					<unittitle>Brochures</unittitle>
+					<unitid>MS084-4-5.1</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<datesingle standarddate="2009">2009</datesingle>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>The Muslim Hoosier</unittitle>
+					<unitid>MS084-4-5.2</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<datesingle standarddate="2009">2009</datesingle>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>News briefs</unittitle>
+					<unitid>MS084-4-5.3</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2005">2005</fromdate>
+							<todate standarddate="2007">2007</todate>
+						</daterange>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Presentations</unittitle>
+					<unitid>MS084-4-5.4</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<daterange>
+							<fromdate standarddate="2007">2007</fromdate>
+							<todate standarddate="2010">2010</todate>
+						</daterange>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Review and way forward address</unittitle>
+					<unitid>MS084-4-5.5</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<datesingle standarddate="2011">2011</datesingle>
+					</unitdatestructured>
+				</did>
+			</c03>
+			<c03 level="file">
+				<did>
+					<unittitle>Website</unittitle>
+					<unitid>MS084-4-5.6</unitid>
+					<unitdatestructured unitdatetype="inclusive">
+						<datesingle standarddate="2009">2009</datesingle>
+					</unitdatestructured>
+				</did>
+			</c03>
+		</dsc>
+	</archdesc>
+</ns:ead>
